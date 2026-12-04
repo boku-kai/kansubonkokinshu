@@ -1,0 +1,31 @@
+{
+ "id": "w118",
+ "repo": "kansubonkokinshu",
+ "repository": "https://github.com/boku-kai/kansubonkokinshu",
+ "title": "巻子本古今集",
+ "writer": "",
+ "script": "仮名",
+ "era": "平安",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Kokin_Wakashu_Okura.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Kokin_Wakashu_Okura.jpg",
+   "width": 650,
+   "height": 313,
+   "license": "Public domain",
+   "artist": "Unknown authorUnknown author",
+   "credit": "[1]",
+   "description": "Preface to the Collected Japanese Poems of Ancient and Modern Times (古今和歌集序, Kokin Wakashū-jō)",
+   "date": "12th centurydate QS:P,+1150-00-00T00:00:00Z/7"
+  }
+ ],
+ "books": []
+}
